@@ -9,6 +9,8 @@
 
 ## 校园公告
 
-[App 读取地址](https://cao150702.github.io/like-downloads/notices/v1/feed.json) · [采集记录](https://github.com/Cao150702/like-downloads/actions/workflows/campus-notices.yml) · [网络测试](https://cao150702.github.io/like-downloads/notices/check.html)
+[公告 v2](https://cao150702.github.io/like-downloads/notices/v2/feed.json) · [旧版公告 v1](https://cao150702.github.io/like-downloads/notices/v1/feed.json) · [采集记录](https://github.com/Cao150702/like-downloads/actions/workflows/campus-notices.yml) · [网络测试](https://cao150702.github.io/like-downloads/notices/check.html)
 
 GitHub Actions 每小时第 17 分读取校务、教务处教学运行、光电学院本科生和机械工程学院通知首页。Feed 按栏目保留原题、发布日期和官方原文链接。采集器只发布近 120 天内的条目，采集失败的栏目保留上次成功结果。首次发布需要四个栏目各成功一次。公告无变化时沿用现有文件。站点继续从 main 发布，公告工作流通过同仓 GITHUB_TOKEN 请求 Pages 重建。
+
+新版客户端读取 v2。v2 保留原有栏目并加入创新创业学院，按公开栏目分页覆盖近 120 天。栏目缺页或读取失败时保留上次成功结果与采集时间。发布方、原文明确的适用对象和截止时间分别记录。

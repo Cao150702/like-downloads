@@ -4,7 +4,7 @@ on:
   pull_request:
     paths:
       - '.github/workflows/campus-notices.yml'
-      - 'scripts/*notices.py'
+      - 'scripts/*notices*.py'
       - 'notices/**'
   schedule:
     - cron: '17 * * * *'
@@ -17,7 +17,7 @@ jobs:
   verify:
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-24.04
-    timeout-minutes: 4
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
@@ -25,11 +25,16 @@ jobs:
       - run: python3 -B -m unittest discover -s scripts -p 'test_collect_notices.py'
       - name: Read the four official columns from the GitHub runner
         run: python3 -B scripts/collect_notices.py --output "$RUNNER_TEMP/feed.json"
+      - name: Verify the v2 feed independently
+        run: |
+          python3 -B scripts/collect_notices_v2.py --output "$RUNNER_TEMP/v2/feed.json" \
+            --legacy notices/v1/feed.json --previous notices/v2/feed.json
+          python3 -B -c 'import json, sys; data = json.load(open(sys.argv[1])); assert data["version"] == 2; assert "cxcy" in data["sources"]' "$RUNNER_TEMP/v2/feed.json"
 
   publish:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
-    timeout-minutes: 5
+    timeout-minutes: 8
     concurrency:
       group: campus-notices-publish
       cancel-in-progress: false
@@ -44,7 +49,13 @@ jobs:
       - name: Collect, validate and save the public feed
         run: |
           python3 -B scripts/collect_notices.py
+          if ! python3 -B scripts/collect_notices_v2.py --output notices/v2/feed.json --legacy notices/v1/feed.json; then
+            echo "::warning::The v2 collection failed. Keeping the previously published v2 feed."
+          fi
           git add -- notices/v1/feed.json
+          if test -f notices/v2/feed.json; then
+            git add -- notices/v2/feed.json
+          fi
           if ! git diff --cached --quiet; then
             git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
               commit -m '更新公开校园公告'
@@ -54,10 +65,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          feed='https://cao150702.github.io/like-downloads/notices/v1/feed.json'
-          if curl --silent --fail --max-time 12 "$feed?run=$GITHUB_RUN_ID" -o "$RUNNER_TEMP/published-feed.json" \
-            && cmp -s notices/v1/feed.json "$RUNNER_TEMP/published-feed.json"; then
-            echo 'The existing site already serves this feed.'
-          else
-            gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq '{status,url}'
-          fi
+          for local_feed in notices/v1/feed.json notices/v2/feed.json; do
+            if ! test -f "$local_feed"; then continue; fi
+            feed="https://cao150702.github.io/like-downloads/$local_feed"
+            if ! curl --silent --fail --max-time 12 "$feed?run=$GITHUB_RUN_ID" -o "$RUNNER_TEMP/published-feed.json" \
+              || ! cmp -s "$local_feed" "$RUNNER_TEMP/published-feed.json"; then
+              gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq '{status,url}'
+              exit
+            fi
+          done

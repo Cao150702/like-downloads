@@ -1,0 +1,503 @@
+{
+  "version": 2,
+  "generatedAt": "2026-12-03T09:01:39.000+00:00",
+  "sources": {
+    "school": [
+      {
+        "title": "关于进一步强化实验室安全管理工作的通知",
+        "date": "2026-11-26",
+        "url": "https://www.usst.edu.cn/2026/1126/c954a71337/page.htm",
+        "publisher": "上海理工大学"
+      },
+      {
+        "title": "关于2027年大学生缴纳城乡居民基本医疗保险费的通知",
+        "date": "2026-11-25",
+        "url": "https://www.usst.edu.cn/2026/1125/c954a71322/page.htm",
+        "publisher": "上海理工大学"
+      },
+      {
+        "title": "关于举办2026年上海理工大学心理委员训练营暨新生心理委员岗前培训的通知",
+        "date": "2026-11-18",
+        "url": "https://www.usst.edu.cn/2026/1118/c954a71187/page.htm",
+        "publisher": "上海理工大学"
+      },
+      {
+        "title": "关于开展2027年春季大学生征兵工作的通知",
+        "date": "2026-11-16",
+        "url": "https://www.usst.edu.cn/2026/1116/c954a71145/page.htm",
+        "publisher": "上海理工大学"
+      },
+      {
+        "title": "关于开展固定资产盘点工作的通知",
+        "date": "2026-11-06",
+        "url": "https://www.usst.edu.cn/2026/1106/c954a70995/page.htm",
+        "publisher": "上海理工大学"
+      },
+      {
+        "title": "关于做好学校2026年度年终结账及2027年度年初开账工作的通知",
+        "date": "2026-11-05",
+        "url": "https://www.usst.edu.cn/2026/1105/c954a70973/page.htm",
+        "publisher": "上海理工大学"
+      },
+      {
+        "title": "关于2027年度学校部门预算网上申报的通知",
+        "date": "2026-11-03",
+        "url": "https://www.usst.edu.cn/2026/1103/c954a70947/page.htm",
+        "publisher": "上海理工大学"
+      },
+      {
+        "title": "关于开展2026年学校消防宣传月活动的通知",
+        "date": "2026-11-02",
+        "url": "https://www.usst.edu.cn/2026/1102/c954a70876/page.htm",
+        "publisher": "上海理工大学"
+      },
+      {
+        "title": "关于学校新版实验室安全管控平台正式运行的通知",
+        "date": "2026-11-02",
+        "url": "https://www.usst.edu.cn/2026/1102/c954a70873/page.htm",
+        "publisher": "上海理工大学"
+      },
+      {
+        "title": "关于做好全校大型教学科研仪器设备动态运行数据对接工作的通知",
+        "date": "2026-11-02",
+        "url": "https://www.usst.edu.cn/2026/1102/c954a70872/page.htm",
+        "publisher": "上海理工大学"
+      },
+      {
+        "title": "关于开展2026年上海理工大学“实验室安全文化月”活动的通知",
+        "date": "2026-09-30",
+        "url": "https://www.usst.edu.cn/2026/0930/c954a70358/page.htm",
+        "publisher": "上海理工大学"
+      },
+      {
+        "title": "关于学校新版实验室安全管控平台上线试运行的通知",
+        "date": "2026-09-30",
+        "url": "https://www.usst.edu.cn/2026/0930/c954a70356/page.htm",
+        "publisher": "上海理工大学"
+      },
+      {
+        "title": "关于集中办理公务卡和公务卡提额业务的通知",
+        "date": "2026-09-30",
+        "url": "https://www.usst.edu.cn/2026/0930/c954a70355/page.htm",
+        "publisher": "上海理工大学"
+      },
+      {
+        "title": "关于2026年国庆节期间后勤服务开放安排的通知",
+        "date": "2026-09-29",
+        "url": "https://www.usst.edu.cn/2026/0929/c954a70325/page.htm",
+        "publisher": "上海理工大学"
+      },
+      {
+        "title": "关于举办第八届“新时代 中国说”大学生讲师赛的通知",
+        "date": "2026-09-28",
+        "url": "https://www.usst.edu.cn/2026/0928/c954a70312/page.htm",
+        "publisher": "上海理工大学"
+      },
+      {
+        "title": "关于2026年中秋节期间后勤服务开放安排的通知",
+        "date": "2026-09-23",
+        "url": "https://www.usst.edu.cn/2026/0923/c954a70277/page.htm",
+        "publisher": "上海理工大学"
+      },
+      {
+        "title": "上海理工大学建校120周年校庆月及校友返校日活动安排公告",
+        "date": "2026-09-23",
+        "url": "https://www.usst.edu.cn/2026/0923/c954a70272/page.htm",
+        "publisher": "上海理工大学"
+      },
+      {
+        "title": "关于梳理2026年项目预算执行情况的通知",
+        "date": "2026-09-18",
+        "url": "https://www.usst.edu.cn/2026/0918/c954a70177/page.htm",
+        "publisher": "上海理工大学"
+      },
+      {
+        "title": "关于2026年中秋节、国庆节放假安排的通知",
+        "date": "2026-09-12",
+        "url": "https://www.usst.edu.cn/2026/0912/c954a70091/page.htm",
+        "publisher": "上海理工大学"
+      },
+      {
+        "title": "关于开展开学及国庆前实验室安全检查的通知",
+        "date": "2026-09-12",
+        "url": "https://www.usst.edu.cn/2026/0912/c954a70090/page.htm",
+        "publisher": "上海理工大学"
+      },
+      {
+        "title": "上海理工大学2026-2027学年学生教育收费补充公示",
+        "date": "2026-09-09",
+        "url": "https://www.usst.edu.cn/2026/0909/c954a70054/page.htm",
+        "publisher": "上海理工大学"
+      },
+      {
+        "title": "关于组织开展上海市第七届“水成杯”高校外文歌曲大赛活动的通知",
+        "date": "2026-09-07",
+        "url": "https://www.usst.edu.cn/2026/0907/c954a70039/page.htm",
+        "publisher": "上海理工大学"
+      },
+      {
+        "title": "上海理工大学推荐参加第十五届“挑战杯”中国大学生创业计划竞赛东北振兴产业升级专项赛作品公示",
+        "date": "2026-08-19",
+        "url": "https://www.usst.edu.cn/2026/0819/c954a69885/page.htm",
+        "publisher": "上海理工大学"
+      },
+      {
+        "title": "关于“爱思唯尔国际期刊专题工作坊”报名通知",
+        "date": "2026-08-17",
+        "url": "https://www.usst.edu.cn/2026/0817/c954a69867/page.htm",
+        "publisher": "上海理工大学"
+      },
+      {
+        "title": "关于 “智启未来·AI智能体实战训练营”（第三期）报名的通知",
+        "date": "2026-08-13",
+        "url": "https://www.usst.edu.cn/2026/0813/c954a69817/page.htm",
+        "publisher": "上海理工大学"
+      },
+      {
+        "title": "关于评选2026年度上海市青年五四奖章的通知",
+        "date": "2026-08-11",
+        "url": "https://www.usst.edu.cn/2026/0811/c954a69790/page.htm",
+        "publisher": "上海理工大学"
+      },
+      {
+        "title": "关于举办“上理科技园杯” 中国国际大学生创新大赛（2026） 上海理工大学选拔赛的通知",
+        "date": "2026-08-11",
+        "url": "https://www.usst.edu.cn/2026/0811/c954a69789/page.htm",
+        "publisher": "上海理工大学"
+      },
+      {
+        "title": "关于南校区六公寓三号楼停电的通知",
+        "date": "2026-08-07",
+        "url": "https://www.usst.edu.cn/2026/0807/c954a69773/page.htm",
+        "publisher": "上海理工大学"
+      }
+    ],
+    "teaching": [
+      {
+        "title": "关于本科生教务管理系统升级维护的通知",
+        "date": "2026-12-03",
+        "url": "https://jwc.usst.edu.cn/2026/1203/c10239a376107/page.htm",
+        "publisher": "教务处"
+      },
+      {
+        "title": "2026年下半年全国大学英语四、六级考试考生须知",
+        "date": "2026-12-01",
+        "url": "https://jwc.usst.edu.cn/2026/1201/c10239a375942/page.htm",
+        "publisher": "教务处"
+      },
+      {
+        "title": "关于2027年度（2024级本科生）普通话水平测试报名的通知",
+        "date": "2026-11-10",
+        "url": "https://jwc.usst.edu.cn/2026/1110/c10239a374480/page.htm",
+        "publisher": "教务处"
+      },
+      {
+        "title": "关于本科生课表查询工具升级上线的通知",
+        "date": "2026-10-29",
+        "url": "https://jwc.usst.edu.cn/2026/1029/c10239a373233/page.htm",
+        "publisher": "教务处"
+      },
+      {
+        "title": "关于公布2026-2027学年第一学期坐班答疑和自习辅导安排的通知",
+        "date": "2026-10-22",
+        "url": "https://jwc.usst.edu.cn/2026/1022/c10239a372764/page.htm",
+        "publisher": "教务处"
+      },
+      {
+        "title": "关于调整校园上下课铃声的通知",
+        "date": "2026-10-21",
+        "url": "https://jwc.usst.edu.cn/2026/1021/c10239a372635/page.htm",
+        "publisher": "教务处"
+      },
+      {
+        "title": "关于做好2026-2027学年第一学期理论类课程期末考核准备工作的通知",
+        "date": "2026-10-21",
+        "url": "https://jwc.usst.edu.cn/2026/1020/c10239a372567/page.htm",
+        "publisher": "教务处"
+      },
+      {
+        "title": "关于2026上海市高等学校信息技术水平考试模拟考试的通知",
+        "date": "2026-10-20",
+        "url": "https://jwc.usst.edu.cn/2026/1020/c10239a372583/page.htm",
+        "publisher": "教务处"
+      },
+      {
+        "title": "关于做好2026-2027学年第二学期本科教学任务落实、排课和选课工作的通知",
+        "date": "2026-10-19",
+        "url": "https://jwc.usst.edu.cn/2026/1019/c10239a372483/page.htm",
+        "publisher": "教务处"
+      },
+      {
+        "title": "关于公布2026年10月结转毕学历学位证书发放安排的通知",
+        "date": "2026-10-16",
+        "url": "https://jwc.usst.edu.cn/2026/1016/c10239a371979/page.htm",
+        "publisher": "教务处"
+      },
+      {
+        "title": "关于2026年入学新生自查核实学信网学籍信息的通知",
+        "date": "2026-10-13",
+        "url": "https://jwc.usst.edu.cn/2026/1013/c10239a371714/page.htm",
+        "publisher": "教务处"
+      },
+      {
+        "title": "关于办理2026年插班生学分认定工作的通知",
+        "date": "2026-09-30",
+        "url": "https://jwc.usst.edu.cn/2026/0930/c10239a371292/page.htm",
+        "publisher": "教务处"
+      },
+      {
+        "title": "关于2026-2027学年第一学期辅修专业退选、缴费相关事宜的通知",
+        "date": "2026-09-23",
+        "url": "https://jwc.usst.edu.cn/2026/0923/c10239a371024/page.htm",
+        "publisher": "教务处"
+      },
+      {
+        "title": "2026年9月本科生申请结业转毕业与学士学位的通知",
+        "date": "2026-09-22",
+        "url": "https://jwc.usst.edu.cn/2026/0922/c10239a370927/page.htm",
+        "publisher": "教务处"
+      },
+      {
+        "title": "关于2026-2027学年第一学期微专业退选事宜的通知",
+        "date": "2026-09-20",
+        "url": "https://jwc.usst.edu.cn/2026/0920/c10239a370847/page.htm",
+        "publisher": "教务处"
+      },
+      {
+        "title": "关于2026-2027学年第一学期补（缓）考成绩录入安排的通知",
+        "date": "2026-09-20",
+        "url": "https://jwc.usst.edu.cn/2026/0920/c10239a370825/page.htm",
+        "publisher": "教务处"
+      },
+      {
+        "title": "关于启动2026年秋季学期“国际化拔尖创新人才培养计划”选课工作的通知",
+        "date": "2026-09-16",
+        "url": "https://jwc.usst.edu.cn/2026/0916/c10239a370611/page.htm",
+        "publisher": "教务处"
+      },
+      {
+        "title": "关于开展2026-2027学年第一学期通识外语类课程学分认定工作的通知",
+        "date": "2026-09-15",
+        "url": "https://jwc.usst.edu.cn/2026/0902/c10239a369943/page.htm",
+        "publisher": "教务处"
+      },
+      {
+        "url": "https://jwc.usst.edu.cn/2026/0914/c10240a370433/page.htm",
+        "date": "2026-09-14",
+        "title": "本科选课指南",
+        "publisher": "教务处"
+      },
+      {
+        "title": "关于2026-2027学年第一学期短学期课程成绩录入安排的通知",
+        "date": "2026-09-07",
+        "url": "https://jwc.usst.edu.cn/2026/0907/c10239a370103/page.htm",
+        "publisher": "教务处"
+      }
+    ],
+    "oece": [
+      {
+        "title": "光电学院第一届“低空技术与工程” 特色班招生通知",
+        "date": "2026-12-02",
+        "url": "https://oece.usst.edu.cn/2026/1202/c17671a376003/page.htm",
+        "publisher": "光电信息与计算机工程学院",
+        "audience": {
+          "text": "光电学院在校本科生，不限专业。",
+          "scope": "restricted",
+          "colleges": [
+            "光电信息与计算机工程学院"
+          ],
+          "verified": true,
+          "evidenceUrl": "https://oece.usst.edu.cn/2026/1202/c17671a376003/page.htm"
+        },
+        "deadline": {
+          "text": "2026 年 12 月 7 日",
+          "at": null,
+          "verified": true,
+          "evidenceUrl": "https://oece.usst.edu.cn/2026/1202/c17671a376003/page.htm"
+        }
+      },
+      {
+        "title": "光电学院第三届“AI+前沿探索班”入选名单公示",
+        "date": "2026-11-27",
+        "url": "https://oece.usst.edu.cn/2026/1127/c17671a375743/page.htm",
+        "publisher": "光电信息与计算机工程学院"
+      },
+      {
+        "title": "第一届光电学院“仪电班”招生通知",
+        "date": "2026-11-25",
+        "url": "https://oece.usst.edu.cn/2026/1125/c17671a375621/page.htm",
+        "publisher": "光电信息与计算机工程学院",
+        "audience": {
+          "text": "全校全日制本科生、硕士研究生。以通知所列理工科专业为主，其他专业可核对兴趣及相关条件。",
+          "scope": "all_students",
+          "verified": true,
+          "evidenceUrl": "https://oece.usst.edu.cn/2026/1125/c17671a375621/page.htm"
+        },
+        "deadline": {
+          "text": "2027 年 1 月 4 日 12:00",
+          "at": "2027-01-04T12:00:00+08:00",
+          "verified": true,
+          "evidenceUrl": "https://oece.usst.edu.cn/2026/1125/c17671a375621/page.htm"
+        }
+      },
+      {
+        "title": "光电学院关于关于2026-2027学年第一学期创新创业大作业学分认定的通知",
+        "date": "2026-11-04",
+        "url": "https://oece.usst.edu.cn/2026/1104/c17671a374147/page.htm",
+        "publisher": "光电信息与计算机工程学院"
+      },
+      {
+        "title": "光电学院第三届“AI+ 前沿探索班”招生通知",
+        "date": "2026-11-04",
+        "url": "https://oece.usst.edu.cn/2026/1104/c17671a374089/page.htm",
+        "publisher": "光电信息与计算机工程学院"
+      },
+      {
+        "title": "光电学院2027届本科毕业论文(设计)工作预安排",
+        "date": "2026-10-15",
+        "url": "https://oece.usst.edu.cn/2026/1015/c17671a371825/page.htm",
+        "publisher": "光电信息与计算机工程学院"
+      },
+      {
+        "title": "关于光电学院2026-2027学年第一学期短学期授课预安排的通知",
+        "date": "2026-09-02",
+        "url": "https://oece.usst.edu.cn/2026/0902/c17671a369933/page.htm",
+        "publisher": "光电信息与计算机工程学院"
+      }
+    ],
+    "mechanical": [
+      {
+        "title": "机械工程学院2026年度大学生创新创业优秀指导教师及优秀指导团队推荐名单公示",
+        "date": "2026-11-30",
+        "url": "https://me.usst.edu.cn/2026/1130/c12289a375898/page.htm",
+        "publisher": "机械工程学院"
+      },
+      {
+        "title": "关于推荐评选2026年度创新创业优秀指导教师、团队的通知",
+        "date": "2026-11-25",
+        "url": "https://me.usst.edu.cn/2026/1125/c12289a375622/page.htm",
+        "publisher": "机械工程学院"
+      },
+      {
+        "title": "关于机械工程学院实施“‘械’手领航”朋辈助学计划的通知",
+        "date": "2026-11-17",
+        "url": "https://me.usst.edu.cn/2026/1117/c12289a375084/page.htm",
+        "publisher": "机械工程学院"
+      },
+      {
+        "title": "报告题目：人工智能时代的论文撰写与发表（Writing and Publishing Papers in the Era of AI）",
+        "date": "2026-11-12",
+        "url": "https://me.usst.edu.cn/2026/1111/c12289a374636/page.htm",
+        "publisher": "机械工程学院"
+      },
+      {
+        "title": "科学探索的良知与边界 ——恪守科研诚信 规范科研行为",
+        "date": "2026-10-14",
+        "url": "https://me.usst.edu.cn/2026/1014/c12289a371766/page.htm",
+        "publisher": "机械工程学院"
+      },
+      {
+        "title": "报告题目：迈向可持续的先进制造 — 利物浦约翰摩尔大学在PCD刀具翻新与增材制造后处理方面的研究",
+        "date": "2026-10-14",
+        "url": "https://me.usst.edu.cn/2026/1014/c12289a371757/page.htm",
+        "publisher": "机械工程学院"
+      },
+      {
+        "title": "任职通知",
+        "date": "2026-10-08",
+        "url": "https://me.usst.edu.cn/2026/1008/c12289a371461/page.htm",
+        "publisher": "机械工程学院"
+      },
+      {
+        "title": "任前公示",
+        "date": "2026-09-23",
+        "url": "https://me.usst.edu.cn/2026/0923/c12289a371033/page.htm",
+        "publisher": "机械工程学院"
+      },
+      {
+        "title": "百廿弦歌映山河 三线初心耀韶华 ——上海理工大学120周年校庆致敬“三线校友”专题活动",
+        "date": "2026-09-22",
+        "url": "https://me.usst.edu.cn/2026/0922/c12289a370965/page.htm",
+        "publisher": "机械工程学院"
+      },
+      {
+        "title": "“寓见百廿，械手同行”——关于上理工机械工程学院 举办“一站式”学生社区寝室文化节活动的通知",
+        "date": "2026-09-21",
+        "url": "https://me.usst.edu.cn/2026/0921/c12289a370858/page.htm",
+        "publisher": "机械工程学院"
+      },
+      {
+        "title": "“智能绿色车辆”研究生微专业招生简章",
+        "date": "2026-09-20",
+        "url": "https://me.usst.edu.cn/2026/0920/c12289a370811/page.htm",
+        "publisher": "机械工程学院"
+      },
+      {
+        "title": "智能工业机器人2026级微专业招生简章",
+        "date": "2026-09-15",
+        "url": "https://me.usst.edu.cn/2026/0915/c12289a370520/page.htm",
+        "publisher": "机械工程学院"
+      }
+    ],
+    "cxcy": [
+      {
+        "title": "第十八届“蓝桥杯”软件类个人赛 上海理工大学校内预选赛获奖名单公示",
+        "date": "2026-12-03",
+        "url": "https://cxcy.usst.edu.cn/2026/1203/c16856a376106/page.htm",
+        "publisher": "创新创业学院"
+      },
+      {
+        "title": "关于推荐评选2026年度创新创业优秀指导教师、团队的通知",
+        "date": "2026-11-24",
+        "url": "https://cxcy.usst.edu.cn/2026/1124/c16856a375488/page.htm",
+        "publisher": "创新创业学院"
+      },
+      {
+        "title": "关于报送2026年度大学生创新创业成果的通知",
+        "date": "2026-11-11",
+        "url": "https://cxcy.usst.edu.cn/2026/1111/c16856a374617/page.htm",
+        "publisher": "创新创业学院"
+      },
+      {
+        "title": "2026年上海市大学生工业设计大赛获奖作品公示",
+        "date": "2026-09-29",
+        "url": "https://cxcy.usst.edu.cn/2026/0929/c16856a371238/page.htm",
+        "publisher": "创新创业学院"
+      },
+      {
+        "title": "“上理科技园杯”中国国际大学生创新大赛上海理工大学校内选拔赛（2026）产业赛道市赛项目公示",
+        "date": "2026-09-16",
+        "url": "https://cxcy.usst.edu.cn/2026/0916/c16856a370641/page.htm",
+        "publisher": "创新创业学院"
+      },
+      {
+        "title": "关于举办“上理科技园杯” 中国国际大学生创新大赛（2026） 上海理工大学选拔赛的通知",
+        "date": "2026-08-07",
+        "url": "https://cxcy.usst.edu.cn/2026/0807/c16856a369395/page.htm",
+        "publisher": "创新创业学院"
+      }
+    ]
+  },
+  "sourceStatus": {
+    "school": {
+      "status": "ok",
+      "checkedAt": "2026-12-03T09:01:39.000+00:00"
+    },
+    "teaching": {
+      "status": "ok",
+      "checkedAt": "2026-12-03T09:01:39.000+00:00"
+    },
+    "oece": {
+      "status": "ok",
+      "checkedAt": "2026-12-03T09:01:39.000+00:00"
+    },
+    "mechanical": {
+      "status": "ok",
+      "checkedAt": "2026-12-03T09:01:39.000+00:00"
+    },
+    "cxcy": {
+      "status": "ok",
+      "checkedAt": "2026-12-03T09:01:39.000+00:00"
+    }
+  }
+}
