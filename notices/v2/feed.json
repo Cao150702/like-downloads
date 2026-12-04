@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-04T05:57:07.000+00:00",
+  "generatedAt": "2026-12-04T14:50:10.000+00:00",
   "sources": {
     "school": [
       {
@@ -173,6 +173,12 @@
       }
     ],
     "teaching": [
+      {
+        "title": "关于做好2027届全日制本科生毕业预审核相关工作的通知",
+        "date": "2026-12-04",
+        "url": "https://jwc.usst.edu.cn/2026/1204/c10239a376217/page.htm",
+        "publisher": "教务处"
+      },
       {
         "title": "关于本科生教务管理系统升级维护的通知",
         "date": "2026-12-03",
@@ -481,23 +487,23 @@
   "sourceStatus": {
     "school": {
       "status": "ok",
-      "checkedAt": "2026-12-04T05:57:07.000+00:00"
+      "checkedAt": "2026-12-04T14:50:10.000+00:00"
     },
     "teaching": {
       "status": "ok",
-      "checkedAt": "2026-12-04T05:57:07.000+00:00"
+      "checkedAt": "2026-12-04T14:50:10.000+00:00"
     },
     "oece": {
       "status": "ok",
-      "checkedAt": "2026-12-04T05:57:07.000+00:00"
+      "checkedAt": "2026-12-04T14:50:10.000+00:00"
     },
     "mechanical": {
       "status": "ok",
-      "checkedAt": "2026-12-04T05:57:07.000+00:00"
+      "checkedAt": "2026-12-04T14:50:10.000+00:00"
     },
     "cxcy": {
-      "status": "stale",
-      "checkedAt": "2026-12-03T09:09:31+00:00"
+      "status": "ok",
+      "checkedAt": "2026-12-04T14:50:10.000+00:00"
     }
   }
 }
