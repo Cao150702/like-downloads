@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-05T14:21:50.000+00:00",
+  "generatedAt": "2026-12-05T22:18:50.000+00:00",
   "sources": {
     "school": [
       {
@@ -163,12 +163,6 @@
         "title": "关于举办“上理科技园杯” 中国国际大学生创新大赛（2026） 上海理工大学选拔赛的通知",
         "date": "2026-08-11",
         "url": "https://www.usst.edu.cn/2026/0811/c954a69789/page.htm",
-        "publisher": "上海理工大学"
-      },
-      {
-        "title": "关于南校区六公寓三号楼停电的通知",
-        "date": "2026-08-07",
-        "url": "https://www.usst.edu.cn/2026/0807/c954a69773/page.htm",
         "publisher": "上海理工大学"
       }
     ],
@@ -475,35 +469,29 @@
         "date": "2026-09-16",
         "url": "https://cxcy.usst.edu.cn/2026/0916/c16856a370641/page.htm",
         "publisher": "创新创业学院"
-      },
-      {
-        "title": "关于举办“上理科技园杯” 中国国际大学生创新大赛（2026） 上海理工大学选拔赛的通知",
-        "date": "2026-08-07",
-        "url": "https://cxcy.usst.edu.cn/2026/0807/c16856a369395/page.htm",
-        "publisher": "创新创业学院"
       }
     ]
   },
   "sourceStatus": {
     "school": {
       "status": "ok",
-      "checkedAt": "2026-12-05T14:21:50.000+00:00"
+      "checkedAt": "2026-12-05T22:18:50.000+00:00"
     },
     "teaching": {
       "status": "ok",
-      "checkedAt": "2026-12-05T14:21:50.000+00:00"
+      "checkedAt": "2026-12-05T22:18:50.000+00:00"
     },
     "oece": {
       "status": "ok",
-      "checkedAt": "2026-12-05T14:21:50.000+00:00"
+      "checkedAt": "2026-12-05T22:18:50.000+00:00"
     },
     "mechanical": {
       "status": "ok",
-      "checkedAt": "2026-12-05T14:21:50.000+00:00"
+      "checkedAt": "2026-12-05T22:18:50.000+00:00"
     },
     "cxcy": {
       "status": "ok",
-      "checkedAt": "2026-12-05T14:21:50.000+00:00"
+      "checkedAt": "2026-12-05T22:18:50.000+00:00"
     }
   }
 }
