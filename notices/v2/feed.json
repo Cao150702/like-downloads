@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-08T05:00:53.000+00:00",
+  "generatedAt": "2026-12-08T16:42:40.000+00:00",
   "sources": {
     "school": [
       {
@@ -180,6 +180,12 @@
     ],
     "teaching": [
       {
+        "title": "关于全国大学英语四六级考试、硕士研究生招生考试教学楼暂停开放及课程调整的通知",
+        "date": "2026-12-08",
+        "url": "https://jwc.usst.edu.cn/2026/1208/c10239a376591/page.htm",
+        "publisher": "教务处"
+      },
+      {
         "title": "关于期末考试期间开放专用自修教室和通宵自修教室的通知",
         "date": "2026-12-07",
         "url": "https://jwc.usst.edu.cn/2026/1208/c10239a376552/page.htm",
@@ -327,12 +333,6 @@
           "verified": true,
           "evidenceUrl": "https://oece.usst.edu.cn/2026/1202/c17671a376003/page.htm"
         }
-      },
-      {
-        "title": "光电学院第三届“AI+前沿探索班”入选名单公示",
-        "date": "2026-11-27",
-        "url": "https://oece.usst.edu.cn/2026/1127/c17671a375743/page.htm",
-        "publisher": "光电信息与计算机工程学院"
       },
       {
         "title": "第一届光电学院“仪电班”招生通知",
@@ -487,23 +487,23 @@
   "sourceStatus": {
     "school": {
       "status": "ok",
-      "checkedAt": "2026-12-08T05:00:53.000+00:00"
+      "checkedAt": "2026-12-08T16:42:40.000+00:00"
     },
     "teaching": {
       "status": "ok",
-      "checkedAt": "2026-12-08T05:00:53.000+00:00"
+      "checkedAt": "2026-12-08T16:42:40.000+00:00"
     },
     "oece": {
       "status": "ok",
-      "checkedAt": "2026-12-08T05:00:53.000+00:00"
+      "checkedAt": "2026-12-08T16:42:40.000+00:00"
     },
     "mechanical": {
       "status": "ok",
-      "checkedAt": "2026-12-08T05:00:53.000+00:00"
+      "checkedAt": "2026-12-08T16:42:40.000+00:00"
     },
     "cxcy": {
       "status": "ok",
-      "checkedAt": "2026-12-08T05:00:53.000+00:00"
+      "checkedAt": "2026-12-08T16:42:40.000+00:00"
     }
   }
 }
