@@ -1,18 +1,12 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-09T02:37:53.000+00:00",
+  "generatedAt": "2026-12-09T16:41:50.000+00:00",
   "sources": {
     "school": [
       {
         "title": "关于开放专用和通宵自修教室的通知",
         "date": "2026-12-08",
         "url": "https://www.usst.edu.cn/2026/1208/c954a71592/page.htm",
-        "publisher": "上海理工大学"
-      },
-      {
-        "title": "军工路1100号第二教学楼维修工程施工公告",
-        "date": "2026-12-04",
-        "url": "https://www.usst.edu.cn/2026/1207/c954a71566/page.htm",
         "publisher": "上海理工大学"
       },
       {
@@ -163,18 +157,6 @@
         "title": "关于 “智启未来·AI智能体实战训练营”（第三期）报名的通知",
         "date": "2026-08-13",
         "url": "https://www.usst.edu.cn/2026/0813/c954a69817/page.htm",
-        "publisher": "上海理工大学"
-      },
-      {
-        "title": "关于评选2026年度上海市青年五四奖章的通知",
-        "date": "2026-08-11",
-        "url": "https://www.usst.edu.cn/2026/0811/c954a69790/page.htm",
-        "publisher": "上海理工大学"
-      },
-      {
-        "title": "关于举办“上理科技园杯” 中国国际大学生创新大赛（2026） 上海理工大学选拔赛的通知",
-        "date": "2026-08-11",
-        "url": "https://www.usst.edu.cn/2026/0811/c954a69789/page.htm",
         "publisher": "上海理工大学"
       }
     ],
@@ -487,23 +469,23 @@
   "sourceStatus": {
     "school": {
       "status": "ok",
-      "checkedAt": "2026-12-09T02:37:53.000+00:00"
+      "checkedAt": "2026-12-09T16:41:50.000+00:00"
     },
     "teaching": {
       "status": "ok",
-      "checkedAt": "2026-12-09T02:37:53.000+00:00"
+      "checkedAt": "2026-12-09T16:41:50.000+00:00"
     },
     "oece": {
       "status": "ok",
-      "checkedAt": "2026-12-09T02:37:53.000+00:00"
+      "checkedAt": "2026-12-09T16:41:50.000+00:00"
     },
     "mechanical": {
       "status": "ok",
-      "checkedAt": "2026-12-09T02:37:53.000+00:00"
+      "checkedAt": "2026-12-09T16:41:50.000+00:00"
     },
     "cxcy": {
-      "status": "stale",
-      "checkedAt": "2026-12-08T16:42:40+00:00"
+      "status": "ok",
+      "checkedAt": "2026-12-09T16:41:50.000+00:00"
     }
   }
 }
