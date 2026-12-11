@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-11T00:10:26.000+00:00",
+  "generatedAt": "2026-12-11T15:04:22.000+00:00",
   "sources": {
     "school": [
       {
@@ -25,12 +25,6 @@
         "title": "关于2027年大学生缴纳城乡居民基本医疗保险费的通知",
         "date": "2026-11-25",
         "url": "https://www.usst.edu.cn/2026/1125/c954a71322/page.htm",
-        "publisher": "上海理工大学"
-      },
-      {
-        "title": "关于举办2026年上海理工大学心理委员训练营暨新生心理委员岗前培训的通知",
-        "date": "2026-11-18",
-        "url": "https://www.usst.edu.cn/2026/1118/c954a71187/page.htm",
         "publisher": "上海理工大学"
       },
       {
@@ -475,23 +469,23 @@
   "sourceStatus": {
     "school": {
       "status": "ok",
-      "checkedAt": "2026-12-11T00:10:26.000+00:00"
+      "checkedAt": "2026-12-11T15:04:22.000+00:00"
     },
     "teaching": {
       "status": "ok",
-      "checkedAt": "2026-12-11T00:10:26.000+00:00"
+      "checkedAt": "2026-12-11T15:04:22.000+00:00"
     },
     "oece": {
       "status": "ok",
-      "checkedAt": "2026-12-11T00:10:26.000+00:00"
+      "checkedAt": "2026-12-11T15:04:22.000+00:00"
     },
     "mechanical": {
       "status": "ok",
-      "checkedAt": "2026-12-11T00:10:26.000+00:00"
+      "checkedAt": "2026-12-11T15:04:22.000+00:00"
     },
     "cxcy": {
       "status": "ok",
-      "checkedAt": "2026-12-11T00:10:26.000+00:00"
+      "checkedAt": "2026-12-11T15:04:22.000+00:00"
     }
   }
 }
