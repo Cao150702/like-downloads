@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-11T15:04:22.000+00:00",
+  "generatedAt": "2026-12-12T07:43:20.000+00:00",
   "sources": {
     "school": [
       {
@@ -151,12 +151,6 @@
         "title": "关于“爱思唯尔国际期刊专题工作坊”报名通知",
         "date": "2026-08-17",
         "url": "https://www.usst.edu.cn/2026/0817/c954a69867/page.htm",
-        "publisher": "上海理工大学"
-      },
-      {
-        "title": "关于 “智启未来·AI智能体实战训练营”（第三期）报名的通知",
-        "date": "2026-08-13",
-        "url": "https://www.usst.edu.cn/2026/0813/c954a69817/page.htm",
         "publisher": "上海理工大学"
       }
     ],
@@ -469,23 +463,23 @@
   "sourceStatus": {
     "school": {
       "status": "ok",
-      "checkedAt": "2026-12-11T15:04:22.000+00:00"
+      "checkedAt": "2026-12-12T07:43:20.000+00:00"
     },
     "teaching": {
       "status": "ok",
-      "checkedAt": "2026-12-11T15:04:22.000+00:00"
+      "checkedAt": "2026-12-12T07:43:20.000+00:00"
     },
     "oece": {
       "status": "ok",
-      "checkedAt": "2026-12-11T15:04:22.000+00:00"
+      "checkedAt": "2026-12-12T07:43:20.000+00:00"
     },
     "mechanical": {
       "status": "ok",
-      "checkedAt": "2026-12-11T15:04:22.000+00:00"
+      "checkedAt": "2026-12-12T07:43:20.000+00:00"
     },
     "cxcy": {
       "status": "ok",
-      "checkedAt": "2026-12-11T15:04:22.000+00:00"
+      "checkedAt": "2026-12-12T07:43:20.000+00:00"
     }
   }
 }
