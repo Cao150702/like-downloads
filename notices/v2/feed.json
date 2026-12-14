@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-14T05:04:56.000+00:00",
+  "generatedAt": "2026-12-14T22:37:40.000+00:00",
   "sources": {
     "school": [
       {
@@ -161,6 +161,24 @@
       }
     ],
     "teaching": [
+      {
+        "title": "关于开展2027年本科生转专业工作的通知",
+        "date": "2026-12-14",
+        "url": "https://jwc.usst.edu.cn/2026/1214/c10239a377030/page.htm",
+        "publisher": "教务处"
+      },
+      {
+        "title": "关于做好2026级理科试验班本科生大类分流工作的通知",
+        "date": "2026-12-14",
+        "url": "https://jwc.usst.edu.cn/2026/1214/c10239a377028/page.htm",
+        "publisher": "教务处"
+      },
+      {
+        "title": "关于开展2027年辅修专业报名工作的通知",
+        "date": "2026-12-14",
+        "url": "https://jwc.usst.edu.cn/2026/1214/c10239a377024/page.htm",
+        "publisher": "教务处"
+      },
       {
         "title": "关于全国大学英语四六级考试、硕士研究生招生考试教学楼暂停开放及课程调整的通知",
         "date": "2026-12-08",
@@ -469,23 +487,23 @@
   "sourceStatus": {
     "school": {
       "status": "ok",
-      "checkedAt": "2026-12-14T05:04:56.000+00:00"
+      "checkedAt": "2026-12-14T22:37:40.000+00:00"
     },
     "teaching": {
       "status": "ok",
-      "checkedAt": "2026-12-14T05:04:56.000+00:00"
+      "checkedAt": "2026-12-14T22:37:40.000+00:00"
     },
     "oece": {
       "status": "ok",
-      "checkedAt": "2026-12-14T05:04:56.000+00:00"
+      "checkedAt": "2026-12-14T22:37:40.000+00:00"
     },
     "mechanical": {
       "status": "ok",
-      "checkedAt": "2026-12-14T05:04:56.000+00:00"
+      "checkedAt": "2026-12-14T22:37:40.000+00:00"
     },
     "cxcy": {
       "status": "ok",
-      "checkedAt": "2026-12-14T05:04:56.000+00:00"
+      "checkedAt": "2026-12-14T22:37:40.000+00:00"
     }
   }
 }
