@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-14T22:37:40.000+00:00",
+  "generatedAt": "2026-12-15T16:49:14.000+00:00",
   "sources": {
     "school": [
       {
@@ -152,15 +152,15 @@
         "date": "2026-08-19",
         "url": "https://www.usst.edu.cn/2026/0819/c954a69885/page.htm",
         "publisher": "上海理工大学"
-      },
-      {
-        "title": "关于“爱思唯尔国际期刊专题工作坊”报名通知",
-        "date": "2026-08-17",
-        "url": "https://www.usst.edu.cn/2026/0817/c954a69867/page.htm",
-        "publisher": "上海理工大学"
       }
     ],
     "teaching": [
+      {
+        "title": "关于2026-2027学年第二学期课程第一轮选课的通知",
+        "date": "2026-12-15",
+        "url": "https://jwc.usst.edu.cn/2026/1215/c10239a377126/page.htm",
+        "publisher": "教务处"
+      },
       {
         "title": "关于开展2027年本科生转专业工作的通知",
         "date": "2026-12-14",
@@ -302,7 +302,7 @@
       {
         "url": "https://jwc.usst.edu.cn/2026/0914/c10240a370433/page.htm",
         "date": "2026-09-14",
-        "title": "本科选课指南",
+        "title": "本科新生选课指导视频",
         "publisher": "教务处"
       },
       {
@@ -487,23 +487,23 @@
   "sourceStatus": {
     "school": {
       "status": "ok",
-      "checkedAt": "2026-12-14T22:37:40.000+00:00"
+      "checkedAt": "2026-12-15T16:49:14.000+00:00"
     },
     "teaching": {
       "status": "ok",
-      "checkedAt": "2026-12-14T22:37:40.000+00:00"
+      "checkedAt": "2026-12-15T16:49:14.000+00:00"
     },
     "oece": {
       "status": "ok",
-      "checkedAt": "2026-12-14T22:37:40.000+00:00"
+      "checkedAt": "2026-12-15T16:49:14.000+00:00"
     },
     "mechanical": {
       "status": "ok",
-      "checkedAt": "2026-12-14T22:37:40.000+00:00"
+      "checkedAt": "2026-12-15T16:49:14.000+00:00"
     },
     "cxcy": {
       "status": "ok",
-      "checkedAt": "2026-12-14T22:37:40.000+00:00"
+      "checkedAt": "2026-12-15T16:49:14.000+00:00"
     }
   }
 }
