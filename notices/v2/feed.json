@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-18T05:20:50.000+00:00",
+  "generatedAt": "2026-12-18T12:43:12.000+00:00",
   "sources": {
     "school": [
       {
@@ -156,6 +156,12 @@
     ],
     "teaching": [
       {
+        "title": "本科生教务管理系统升级维护通知",
+        "date": "2026-12-18",
+        "url": "https://jwc.usst.edu.cn/2026/1218/c10239a377374/page.htm",
+        "publisher": "教务处"
+      },
+      {
         "title": "关于2027年元旦期间本科教学安排的通知",
         "date": "2026-12-17",
         "url": "https://jwc.usst.edu.cn/2026/1217/c10239a377260/page.htm",
@@ -165,12 +171,6 @@
         "title": "关于查询2026-2027学年第一学期期末考试周课程考试安排通知",
         "date": "2026-12-17",
         "url": "https://jwc.usst.edu.cn/2026/1216/c10239a377237/page.htm",
-        "publisher": "教务处"
-      },
-      {
-        "title": "本科生教务管理系统升级维护通知",
-        "date": "2026-12-16",
-        "url": "https://jwc.usst.edu.cn/2026/1216/c10239a377238/page.htm",
         "publisher": "教务处"
       },
       {
@@ -517,23 +517,23 @@
   "sourceStatus": {
     "school": {
       "status": "ok",
-      "checkedAt": "2026-12-18T05:20:50.000+00:00"
+      "checkedAt": "2026-12-18T12:43:12.000+00:00"
     },
     "teaching": {
       "status": "ok",
-      "checkedAt": "2026-12-18T05:20:50.000+00:00"
+      "checkedAt": "2026-12-18T12:43:12.000+00:00"
     },
     "oece": {
       "status": "ok",
-      "checkedAt": "2026-12-18T05:20:50.000+00:00"
+      "checkedAt": "2026-12-18T12:43:12.000+00:00"
     },
     "mechanical": {
       "status": "ok",
-      "checkedAt": "2026-12-18T05:20:50.000+00:00"
+      "checkedAt": "2026-12-18T12:43:12.000+00:00"
     },
     "cxcy": {
       "status": "ok",
-      "checkedAt": "2026-12-18T05:20:50.000+00:00"
+      "checkedAt": "2026-12-18T12:43:12.000+00:00"
     }
   }
 }
