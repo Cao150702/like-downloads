@@ -1,18 +1,12 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-19T06:24:26.000+00:00",
+  "generatedAt": "2026-12-19T13:14:26.000+00:00",
   "sources": {
     "school": [
       {
         "title": "关于2027年元旦放假安排的通知",
         "date": "2026-12-16",
         "url": "https://www.usst.edu.cn/2026/1216/c954a71724/page.htm",
-        "publisher": "上海理工大学"
-      },
-      {
-        "title": "关于评选2025-2026年度上海理工大学三八红旗手 （集体）、优秀妇女工作者和推荐上海市教育系统 三八红旗手（集体）培育对象的通知",
-        "date": "2026-12-14",
-        "url": "https://www.usst.edu.cn/2026/1214/c954a71675/page.htm",
         "publisher": "上海理工大学"
       },
       {
@@ -517,23 +511,23 @@
   "sourceStatus": {
     "school": {
       "status": "ok",
-      "checkedAt": "2026-12-19T06:24:26.000+00:00"
+      "checkedAt": "2026-12-19T13:14:26.000+00:00"
     },
     "teaching": {
       "status": "ok",
-      "checkedAt": "2026-12-19T06:24:26.000+00:00"
+      "checkedAt": "2026-12-19T13:14:26.000+00:00"
     },
     "oece": {
       "status": "ok",
-      "checkedAt": "2026-12-19T06:24:26.000+00:00"
+      "checkedAt": "2026-12-19T13:14:26.000+00:00"
     },
     "mechanical": {
       "status": "ok",
-      "checkedAt": "2026-12-19T06:24:26.000+00:00"
+      "checkedAt": "2026-12-19T13:14:26.000+00:00"
     },
     "cxcy": {
       "status": "ok",
-      "checkedAt": "2026-12-19T06:24:26.000+00:00"
+      "checkedAt": "2026-12-19T13:14:26.000+00:00"
     }
   }
 }
