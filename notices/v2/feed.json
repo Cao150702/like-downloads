@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-21T05:38:33.000+00:00",
+  "generatedAt": "2026-12-21T15:16:23.000+00:00",
   "sources": {
     "school": [
       {
@@ -403,6 +403,18 @@
     ],
     "mechanical": [
       {
+        "title": "关于2026年度五、六级岗位聘任评议通过人员名单公示",
+        "date": "2026-12-21",
+        "url": "https://me.usst.edu.cn/2026/1221/c12289a377525/page.htm",
+        "publisher": "机械工程学院"
+      },
+      {
+        "title": "机械工程学院2026年度高级专业技术职务聘任推荐(评议)结果公示",
+        "date": "2026-12-21",
+        "url": "https://me.usst.edu.cn/2026/1221/c12289a377523/page.htm",
+        "publisher": "机械工程学院"
+      },
+      {
         "title": "关于开展2026年个人年度考核线上填报工作的通知",
         "date": "2026-12-16",
         "url": "https://me.usst.edu.cn/2026/1216/c12289a377181/page.htm",
@@ -517,23 +529,23 @@
   "sourceStatus": {
     "school": {
       "status": "ok",
-      "checkedAt": "2026-12-21T05:38:33.000+00:00"
+      "checkedAt": "2026-12-21T15:16:23.000+00:00"
     },
     "teaching": {
       "status": "ok",
-      "checkedAt": "2026-12-21T05:38:33.000+00:00"
+      "checkedAt": "2026-12-21T15:16:23.000+00:00"
     },
     "oece": {
       "status": "ok",
-      "checkedAt": "2026-12-21T05:38:33.000+00:00"
+      "checkedAt": "2026-12-21T15:16:23.000+00:00"
     },
     "mechanical": {
       "status": "ok",
-      "checkedAt": "2026-12-21T05:38:33.000+00:00"
+      "checkedAt": "2026-12-21T15:16:23.000+00:00"
     },
     "cxcy": {
       "status": "ok",
-      "checkedAt": "2026-12-21T05:38:33.000+00:00"
+      "checkedAt": "2026-12-21T15:16:23.000+00:00"
     }
   }
 }
