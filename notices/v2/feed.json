@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-23T00:29:12.000+00:00",
+  "generatedAt": "2026-12-23T07:14:35.000+00:00",
   "sources": {
     "school": [
       {
@@ -332,33 +332,6 @@
     ],
     "oece": [
       {
-        "title": "光电学院第一届“低空技术与工程”特色班录取名单公示",
-        "date": "2026-12-17",
-        "url": "https://oece.usst.edu.cn/2026/1217/c17671a377266/page.htm",
-        "publisher": "光电信息与计算机工程学院"
-      },
-      {
-        "title": "光电学院第一届“低空技术与工程” 特色班招生通知",
-        "date": "2026-12-02",
-        "url": "https://oece.usst.edu.cn/2026/1202/c17671a376003/page.htm",
-        "publisher": "光电信息与计算机工程学院",
-        "audience": {
-          "text": "光电学院在校本科生，不限专业。",
-          "scope": "restricted",
-          "colleges": [
-            "光电信息与计算机工程学院"
-          ],
-          "verified": true,
-          "evidenceUrl": "https://oece.usst.edu.cn/2026/1202/c17671a376003/page.htm"
-        },
-        "deadline": {
-          "text": "2026 年 12 月 7 日",
-          "at": null,
-          "verified": true,
-          "evidenceUrl": "https://oece.usst.edu.cn/2026/1202/c17671a376003/page.htm"
-        }
-      },
-      {
         "title": "第一届光电学院“仪电班”招生通知",
         "date": "2026-11-25",
         "url": "https://oece.usst.edu.cn/2026/1125/c17671a375621/page.htm",
@@ -380,12 +353,6 @@
         "title": "光电学院关于关于2026-2027学年第一学期创新创业大作业学分认定的通知",
         "date": "2026-11-04",
         "url": "https://oece.usst.edu.cn/2026/1104/c17671a374147/page.htm",
-        "publisher": "光电信息与计算机工程学院"
-      },
-      {
-        "title": "光电学院第三届“AI+ 前沿探索班”招生通知",
-        "date": "2026-11-04",
-        "url": "https://oece.usst.edu.cn/2026/1104/c17671a374089/page.htm",
         "publisher": "光电信息与计算机工程学院"
       },
       {
@@ -529,23 +496,23 @@
   "sourceStatus": {
     "school": {
       "status": "ok",
-      "checkedAt": "2026-12-23T00:29:12.000+00:00"
+      "checkedAt": "2026-12-23T07:14:35.000+00:00"
     },
     "teaching": {
       "status": "ok",
-      "checkedAt": "2026-12-23T00:29:12.000+00:00"
+      "checkedAt": "2026-12-23T07:14:35.000+00:00"
     },
     "oece": {
       "status": "ok",
-      "checkedAt": "2026-12-23T00:29:12.000+00:00"
+      "checkedAt": "2026-12-23T07:14:35.000+00:00"
     },
     "mechanical": {
       "status": "ok",
-      "checkedAt": "2026-12-23T00:29:12.000+00:00"
+      "checkedAt": "2026-12-23T07:14:35.000+00:00"
     },
     "cxcy": {
       "status": "ok",
-      "checkedAt": "2026-12-23T00:29:12.000+00:00"
+      "checkedAt": "2026-12-23T07:14:35.000+00:00"
     }
   }
 }
