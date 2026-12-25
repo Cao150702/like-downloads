@@ -1,8 +1,14 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-25T02:34:35.000+00:00",
+  "generatedAt": "2026-12-25T10:29:24.000+00:00",
   "sources": {
     "school": [
+      {
+        "title": "体育健身中心地下停车场步行楼梯出口安装雨棚项目施工公告",
+        "date": "2026-12-25",
+        "url": "https://www.usst.edu.cn/2026/1225/c954a71940/page.htm",
+        "publisher": "上海理工大学"
+      },
       {
         "title": "关于做好2026年度部门述职考核工作的通知",
         "date": "2026-12-22",
@@ -163,8 +169,8 @@
     "teaching": [
       {
         "title": "本科生教务管理系统升级维护通知",
-        "date": "2026-12-18",
-        "url": "https://jwc.usst.edu.cn/2026/1218/c10239a377374/page.htm",
+        "date": "2026-12-25",
+        "url": "https://jwc.usst.edu.cn/2026/1225/c10239a377791/page.htm",
         "publisher": "教务处"
       },
       {
@@ -496,23 +502,23 @@
   "sourceStatus": {
     "school": {
       "status": "ok",
-      "checkedAt": "2026-12-25T02:34:35.000+00:00"
+      "checkedAt": "2026-12-25T10:29:24.000+00:00"
     },
     "teaching": {
       "status": "ok",
-      "checkedAt": "2026-12-25T02:34:35.000+00:00"
+      "checkedAt": "2026-12-25T10:29:24.000+00:00"
     },
     "oece": {
       "status": "ok",
-      "checkedAt": "2026-12-25T02:34:35.000+00:00"
+      "checkedAt": "2026-12-25T10:29:24.000+00:00"
     },
     "mechanical": {
       "status": "ok",
-      "checkedAt": "2026-12-25T02:34:35.000+00:00"
+      "checkedAt": "2026-12-25T10:29:24.000+00:00"
     },
     "cxcy": {
       "status": "ok",
-      "checkedAt": "2026-12-25T02:34:35.000+00:00"
+      "checkedAt": "2026-12-25T10:29:24.000+00:00"
     }
   }
 }
