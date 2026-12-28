@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-27T23:51:29.000+00:00",
+  "generatedAt": "2026-12-28T06:28:36.000+00:00",
   "sources": {
     "school": [
       {
@@ -376,6 +376,12 @@
     ],
     "mechanical": [
       {
+        "title": "国际先进磨粒技术研讨会（ISAAT）投稿通知",
+        "date": "2026-12-28",
+        "url": "https://me.usst.edu.cn/2026/1228/c12289a377852/page.htm",
+        "publisher": "机械工程学院"
+      },
+      {
         "title": "关于开展2026年个人年度考核线上填报工作的通知",
         "date": "2026-12-16",
         "url": "https://me.usst.edu.cn/2026/1216/c12289a377181/page.htm",
@@ -450,21 +456,9 @@
     ],
     "cxcy": [
       {
-        "title": "关于2026年度创新创业优秀指导教师和优秀指导团队评选结果的公示",
-        "date": "2026-12-07",
-        "url": "https://cxcy.usst.edu.cn/2026/1207/c16856a376533/page.htm",
-        "publisher": "创新创业学院"
-      },
-      {
         "title": "第十八届“蓝桥杯”软件类个人赛 上海理工大学校内预选赛获奖名单公示",
         "date": "2026-12-03",
         "url": "https://cxcy.usst.edu.cn/2026/1203/c16856a376106/page.htm",
-        "publisher": "创新创业学院"
-      },
-      {
-        "title": "关于推荐评选2026年度创新创业优秀指导教师、团队的通知",
-        "date": "2026-11-24",
-        "url": "https://cxcy.usst.edu.cn/2026/1124/c16856a375488/page.htm",
         "publisher": "创新创业学院"
       },
       {
@@ -490,23 +484,23 @@
   "sourceStatus": {
     "school": {
       "status": "ok",
-      "checkedAt": "2026-12-27T23:51:29.000+00:00"
+      "checkedAt": "2026-12-28T06:28:36.000+00:00"
     },
     "teaching": {
       "status": "ok",
-      "checkedAt": "2026-12-27T23:51:29.000+00:00"
+      "checkedAt": "2026-12-28T06:28:36.000+00:00"
     },
     "oece": {
       "status": "ok",
-      "checkedAt": "2026-12-27T23:51:29.000+00:00"
+      "checkedAt": "2026-12-28T06:28:36.000+00:00"
     },
     "mechanical": {
       "status": "ok",
-      "checkedAt": "2026-12-27T23:51:29.000+00:00"
+      "checkedAt": "2026-12-28T06:28:36.000+00:00"
     },
     "cxcy": {
       "status": "ok",
-      "checkedAt": "2026-12-27T23:51:29.000+00:00"
+      "checkedAt": "2026-12-28T06:28:36.000+00:00"
     }
   }
 }
