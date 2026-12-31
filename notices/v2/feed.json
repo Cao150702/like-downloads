@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-31T10:52:38.000+00:00",
+  "generatedAt": "2026-12-31T18:44:24.000+00:00",
   "sources": {
     "school": [
       {
@@ -390,12 +390,6 @@
         "date": "2026-10-15",
         "url": "https://oece.usst.edu.cn/2026/1015/c17671a371825/page.htm",
         "publisher": "光电信息与计算机工程学院"
-      },
-      {
-        "title": "关于光电学院2026-2027学年第一学期短学期授课预安排的通知",
-        "date": "2026-09-02",
-        "url": "https://oece.usst.edu.cn/2026/0902/c17671a369933/page.htm",
-        "publisher": "光电信息与计算机工程学院"
       }
     ],
     "mechanical": [
@@ -514,23 +508,23 @@
   "sourceStatus": {
     "school": {
       "status": "ok",
-      "checkedAt": "2026-12-31T10:52:38.000+00:00"
+      "checkedAt": "2026-12-31T18:44:24.000+00:00"
     },
     "teaching": {
       "status": "ok",
-      "checkedAt": "2026-12-31T10:52:38.000+00:00"
+      "checkedAt": "2026-12-31T18:44:24.000+00:00"
     },
     "oece": {
       "status": "ok",
-      "checkedAt": "2026-12-31T10:52:38.000+00:00"
+      "checkedAt": "2026-12-31T18:44:24.000+00:00"
     },
     "mechanical": {
       "status": "ok",
-      "checkedAt": "2026-12-31T10:52:38.000+00:00"
+      "checkedAt": "2026-12-31T18:44:24.000+00:00"
     },
     "cxcy": {
       "status": "ok",
-      "checkedAt": "2026-12-31T10:52:38.000+00:00"
+      "checkedAt": "2026-12-31T18:44:24.000+00:00"
     }
   }
 }
