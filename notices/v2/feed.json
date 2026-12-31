@@ -1,8 +1,14 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-31T02:40:58.000+00:00",
+  "generatedAt": "2026-12-31T10:52:38.000+00:00",
   "sources": {
     "school": [
+      {
+        "title": "北校区沪江学院及第一、第二办公楼停电公告",
+        "date": "2026-12-31",
+        "url": "https://www.usst.edu.cn/2026/1231/c954a72010/page.htm",
+        "publisher": "上海理工大学"
+      },
       {
         "title": "关于2027年“元旦”期间后勤服务开放安排的通知",
         "date": "2026-12-31",
@@ -100,12 +106,6 @@
         "publisher": "上海理工大学"
       },
       {
-        "title": "关于做好全校大型教学科研仪器设备动态运行数据对接工作的通知",
-        "date": "2026-11-02",
-        "url": "https://www.usst.edu.cn/2026/1102/c954a70872/page.htm",
-        "publisher": "上海理工大学"
-      },
-      {
         "title": "关于开展2026年上海理工大学“实验室安全文化月”活动的通知",
         "date": "2026-09-30",
         "url": "https://www.usst.edu.cn/2026/0930/c954a70358/page.htm",
@@ -179,6 +179,12 @@
       }
     ],
     "teaching": [
+      {
+        "title": "各学院2027年本科生转专业实施方案汇总",
+        "date": "2026-12-31",
+        "url": "https://jwc.usst.edu.cn/2026/1231/c10239a378027/page.htm",
+        "publisher": "教务处"
+      },
       {
         "title": "关于2026-2027学年第一学期期末考试成绩录入安排的通知",
         "date": "2026-12-29",
@@ -394,6 +400,12 @@
     ],
     "mechanical": [
       {
+        "title": "2026 年度机械工程学院教职工年度考核工作方案",
+        "date": "2026-12-31",
+        "url": "https://me.usst.edu.cn/2026/1231/c12289a378024/page.htm",
+        "publisher": "机械工程学院"
+      },
+      {
         "title": "国际先进磨粒技术研讨会（ISAAT）投稿通知",
         "date": "2026-12-28",
         "url": "https://me.usst.edu.cn/2026/1228/c12289a377852/page.htm",
@@ -502,23 +514,23 @@
   "sourceStatus": {
     "school": {
       "status": "ok",
-      "checkedAt": "2026-12-31T02:40:58.000+00:00"
+      "checkedAt": "2026-12-31T10:52:38.000+00:00"
     },
     "teaching": {
       "status": "ok",
-      "checkedAt": "2026-12-31T02:40:58.000+00:00"
+      "checkedAt": "2026-12-31T10:52:38.000+00:00"
     },
     "oece": {
       "status": "ok",
-      "checkedAt": "2026-12-31T02:40:58.000+00:00"
+      "checkedAt": "2026-12-31T10:52:38.000+00:00"
     },
     "mechanical": {
       "status": "ok",
-      "checkedAt": "2026-12-31T02:40:58.000+00:00"
+      "checkedAt": "2026-12-31T10:52:38.000+00:00"
     },
     "cxcy": {
       "status": "ok",
-      "checkedAt": "2026-12-31T02:40:58.000+00:00"
+      "checkedAt": "2026-12-31T10:52:38.000+00:00"
     }
   }
 }
