@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2027-01-01T23:36:01.000+00:00",
+  "generatedAt": "2027-01-02T06:09:40.000+00:00",
   "sources": {
     "school": [
       {
@@ -502,23 +502,23 @@
   "sourceStatus": {
     "school": {
       "status": "ok",
-      "checkedAt": "2027-01-01T23:36:01.000+00:00"
+      "checkedAt": "2027-01-02T06:09:40.000+00:00"
     },
     "teaching": {
       "status": "ok",
-      "checkedAt": "2027-01-01T23:36:01.000+00:00"
+      "checkedAt": "2027-01-02T06:09:40.000+00:00"
     },
     "oece": {
       "status": "ok",
-      "checkedAt": "2027-01-01T23:36:01.000+00:00"
+      "checkedAt": "2027-01-02T06:09:40.000+00:00"
     },
     "mechanical": {
       "status": "ok",
-      "checkedAt": "2027-01-01T23:36:01.000+00:00"
+      "checkedAt": "2027-01-02T06:09:40.000+00:00"
     },
     "cxcy": {
       "status": "ok",
-      "checkedAt": "2027-01-01T23:36:01.000+00:00"
+      "checkedAt": "2027-01-02T06:09:40.000+00:00"
     }
   }
 }
